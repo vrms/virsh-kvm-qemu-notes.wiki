@@ -8,20 +8,19 @@
 
 `$ sudo qemu-img snapshot -c sn1 [my_image].qcow2`
 
-**3.) check on the snapshot
+**3.) check on the snapshot**
 
 `$ sudo qemu-img info [my_image].qcow`
 
-** restart VM**
+**4.) restart VM**
 
 `$ sudo virsh start [my_domain]`
 
 
 # Note
 
-you won't see the snapshot with this 
+`$ virsh domblklist [my_domain]` will not show such a snapshot on your domain. not clear yet, why though. 
 
-`$ virsh domblklist [my_domain]`
   
 
 
