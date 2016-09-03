@@ -19,7 +19,7 @@
 
 # Note
 
-`$ virsh domblklist [my_domain]` will not show such a snapshot on your domain. not clear yet, why though. 
+`$ virsh domblklist [my_domain]` nor `$ virsh snapshot-list [my_domain] ` will not show such a snapshot. not clear yet, why that is so though. 
 
   
 
