@@ -10,14 +10,13 @@
 
 **3.) check on the snapshot**
 
-`$ sudo qemu-img info [my_image].qcow` or `$ qemu-img snapshot -l [my_image}.qcow2`
+`$ sudo qemu-img info [my_image].qcow` or `$ qemu-img snapshot -l [my_image}.qcow2`  
+  
+**Note** _neither `$ virsh domblklist [my_domain]` nor `$ virsh snapshot-list [my_domain] ` will show such a snapshot. Not clear yet, why that is so though._  
 
 **4.) restart VM**
 
 `$ sudo virsh start [my_domain]`
-
-
-** Note ** _neither `$ virsh domblklist [my_domain]` nor `$ virsh snapshot-list [my_domain] ` will not show such a snapshot. not clear yet, why that is so though._  
   
 ## revert to a previous snapshot
 
