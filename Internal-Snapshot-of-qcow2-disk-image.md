@@ -7,6 +7,7 @@
 **2.) make and internal snapshot** of the disk image (_there are other types of snapshots as well_)
 
 `$ cd /path/to/image_files`  
+`$ ls -l`  
 `$ sudo qemu-img snapshot -c sn1 [my_image].qcow2`
 
 **3.) check on the snapshot**
